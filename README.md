@@ -2,18 +2,19 @@
 
 ## About This Repository
 
-This repository documents my 45-day practical journey of learning Computer Networking from Basic to Advanced, focusing on real-world DevOps applications.
+Welcome to my 45-day practical journey of learning Computer Networking from Basic to Advanced, focusing on real-world DevOps applications.
 
 ## Learning Objectives
 
-- Understand computer networking fundamentals.
-- Master IP addressing and subnetting.
-- Learn DNS, DHCP, NAT and routing.
+- Understand networking fundamentals.
+- Learn IP addressing and subnetting.
+- Understand DNS, DHCP, NAT and routing.
 - Practice Linux networking.
-- Understand Docker networking.
+- Master Docker networking.
 - Configure Nginx reverse proxy and load balancing.
-- Implement network security and monitoring.
+- Implement network security.
 - Integrate networking with Jenkins and GitHub Actions.
+- Monitor network performance using Prometheus and Grafana.
 
 ## Technologies
 
@@ -36,15 +37,17 @@ This repository documents my 45-day practical journey of learning Computer Netwo
 
 ## Final Project
 
-NetOps – DevOps Network Automation and Monitoring Platform.
+**NetOps – DevOps Network Automation and Monitoring Platform**
 
-## Learning Approach
+## Learning Method
 
-Every day includes:
+Each day includes:
 - Theory and documentation
-- Linux commands
-- Practical implementation
+- Practical Linux commands
+- Real-world implementation
 - Screenshots and results
 - GitHub commits
 
-**Goal:** Develop strong networking skills for a DevOps Engineering career.
+## Goal
+
+To develop strong computer networking skills for a professional DevOps Engineering career.
