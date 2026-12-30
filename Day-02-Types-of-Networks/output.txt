@@ -1,0 +1,14 @@
+DAY 02 - TYPES OF NETWORKS
+==========================
+
+1. Network interfaces inspected successfully.
+2. Network device status checked.
+3. Routing table inspected successfully.
+4. Default gateway information checked.
+5. Local network connectivity test completed.
+
+Learning:
+Understood PAN, LAN, MAN and WAN
+and practised basic Linux network inspection.
+
+Result: Day 02 practical completed.
