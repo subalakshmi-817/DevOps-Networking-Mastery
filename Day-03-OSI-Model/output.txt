@@ -1,0 +1,25 @@
+========================================
+DAY 03 - OSI MODEL PRACTICAL OUTPUT
+========================================
+
+1. Application Layer
+   DNS lookup tested using nslookup.
+
+2. Transport Layer
+   HTTPS connectivity tested using curl.
+
+3. Network Layer
+   IP address information checked using ip addr.
+
+4. Network Layer
+   Routing information checked using ip route.
+
+5. Data Link Layer
+   Network interface and MAC information checked using ip link.
+
+6. Network Interface Status
+   Device status checked using nmcli.
+
+========================================
+PRACTICAL COMPLETED
+========================================
